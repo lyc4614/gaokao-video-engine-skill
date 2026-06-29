@@ -1,0 +1,8 @@
+interface:
+  display_name: "Gaokao Video Engine"
+  short_description: "Turn Gaokao admission-planning drafts into Remotion video data and renders."
+  default_prompt: "Use $gaokao-video-engine to choose a video template, structure this Gaokao article, validate the data, and render a preview."
+  brand_color: "#F7D84A"
+
+policy:
+  allow_implicit_invocation: true
