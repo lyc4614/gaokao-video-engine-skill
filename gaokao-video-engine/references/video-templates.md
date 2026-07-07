@@ -82,6 +82,47 @@ Core item fields:
 
 Renderable status: implemented.
 
+## School Spotlight
+
+Template type:
+
+```text
+school-spotlight
+```
+
+Use for:
+
+- 国家电网相关院校盘点
+- 某行业相关学校清单
+- 单篇学校推荐或避坑清单
+- 同一就业方向下的院校对比
+- 需要比普通三栏盘点更聚焦的学校专题
+
+Repeated unit:
+
+- University or college.
+
+Typical sections:
+
+- 就业方向
+- 学校层级
+- 地区
+- 适合人群
+
+Core item fields:
+
+- `name`
+- `city`
+- `tags`
+- `bullets`
+- `aceMajors`
+- `employment`
+- `fitFor`
+- `scoreBand`
+- `keyPoint`
+
+Renderable status: implemented.
+
 ## Professional Ranking
 
 Template type:
@@ -111,7 +152,7 @@ Typical sections:
 - C
 - D
 
-Renderable status: schema reserved; visual template may need implementation.
+Renderable status: implemented.
 
 ## Admission Knowledge
 
@@ -141,13 +182,53 @@ Typical sections:
 - 看就业
 - 避坑
 
-Renderable status: schema reserved; visual template may need implementation.
+Renderable status: implemented.
+
+## Narration Visual
+
+Template type:
+
+```text
+narration-visual
+```
+
+Use for:
+
+- 旁白驱动的知识解释
+- 需要逐句拆解的政策、报考逻辑或避坑内容
+- 不适合城市/学校/专业列表，但适合用关键词、对比、点阵、条形图或标签说明的内容
+- 需要把长文先做成讲解视频而非清单视频
+
+Repeated unit:
+
+- Narration beat or visual scene.
+
+Typical sections:
+
+- 问题
+- 判断标准
+- 对比
+- 结论
+
+Core item fields:
+
+- `title`
+- `narration`
+- `keywords`
+- `visualType`
+- `emphasis`
+- `bullets`
+- `keyPoint`
+
+Renderable status: implemented.
 
 ## Selection Rule
 
 Pick the template by the repeated visual object:
 
 - Cities -> `city-recommendation`
-- Schools or score-band school lists -> `university-review`
+- Broad school or score-band school lists -> `university-review`
+- Focused school groups tied to one path or theme -> `school-spotlight`
 - Majors ranked into tiers -> `professional-ranking`
 - Abstract strategy steps -> `admission-knowledge`
+- Narration-led explainers or policy logic -> `narration-visual`

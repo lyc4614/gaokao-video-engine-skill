@@ -11,6 +11,8 @@ Find the engine root. It should contain:
 - `src/Root.tsx`
 - `src/schema/videoSchema.ts`
 - `src/templates/`
+- `src/templates/TemplateRenderer.tsx`
+- `src/utils/composition.ts`
 - `src/data/samples/`
 - `scripts/validateVideoData.ts`
 
@@ -85,7 +87,14 @@ Render the relevant composition only after validation passes. Use the engine's s
 npm run render
 ```
 
-If rendering directly with Remotion, choose the correct composition id, such as `CityRecommendation` or `UniversityReview`.
+If rendering directly with Remotion, choose the correct composition id:
+
+- `CityRecommendation`
+- `UniversityReview`
+- `SchoolSpotlight`
+- `ProfessionalRanking`
+- `AdmissionKnowledge`
+- `NarrationVisual`
 
 ## 7. User Review And GitHub
 

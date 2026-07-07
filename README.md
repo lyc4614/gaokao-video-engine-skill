@@ -8,7 +8,10 @@ This skill helps Codex turn Gaokao articles, DOCX drafts, outlines, and scripts 
 
 - City recommendation videos.
 - University and score-band school review videos.
-- Reserved workflows for major ranking and admission-knowledge videos.
+- School spotlight and focused school-list videos.
+- Major ranking videos.
+- Admission-knowledge and strategy explainer videos.
+- Narration-led visual explainer videos.
 - Data-driven Remotion authoring.
 - Validation-first rendering.
 - GitHub-safe publishing rules.
@@ -41,10 +44,12 @@ npm install
 npm run dev
 ```
 
+The companion engine may be private. Make sure the active GitHub account has access before cloning or pushing.
+
 ## Example Prompts
 
 ```text
-Use the Gaokao Video Engine skill to turn this DOCX article into a UniversityReview video.
+Use the Gaokao Video Engine skill to turn this DOCX article into a SchoolSpotlight video.
 ```
 
 ```text
@@ -52,7 +57,7 @@ Use the Gaokao Video Engine skill to turn this DOCX article into a UniversityRev
 ```
 
 ```text
-Use this skill to render a CityRecommendation video, then wait for my review before pushing to GitHub.
+Use this skill to render an AdmissionKnowledge explainer, then wait for my review before pushing to GitHub.
 ```
 
 ## Repository Layout

@@ -24,10 +24,20 @@ Common metadata:
 
 Canvas presets:
 
-- `horizontal`: 1920x1080, default for long-form landscape videos.
-- `vertical`: 1080x1920.
-- `square`: 1080x1080.
-- `classic`: 1440x1080.
+- `horizontal`: 1920x1080, current supported preset for templates.
+- `vertical`: 1080x1920, present in schema but currently rejected by template validation.
+- `square`: 1080x1080, present in schema but currently rejected by template validation.
+- `classic`: 1440x1080, present in schema but currently rejected by template validation.
+
+The current engine refines canvas validation to horizontal only. Do not author vertical, square, or classic videos unless the engine schema has changed.
+
+Optional conversion fields:
+
+- `keyword`: reply or call-to-action keyword.
+- `privateAction`: private-message action.
+- `softwareEntry`: software or workflow entry.
+- `replyText`: optional reply text.
+- `sourceNeeded`: whether source verification is required.
 
 ## Shared Item Fields
 
@@ -94,9 +104,30 @@ Required fields:
 }
 ```
 
+## School Spotlight Item
+
+`school-spotlight` currently uses the same section and item shape as `university-review`.
+
+Required fields:
+
+```ts
+{
+  id: string;
+  name: string;
+  city: string;
+  tags: string[];
+  bullets: string[];
+  aceMajors: string[];
+  employment: string[];
+  fitFor: string;
+  keyPoint: string;
+  scoreBand?: string;
+}
+```
+
 ## Professional Ranking Item
 
-Expected fields:
+Required fields:
 
 ```ts
 {
@@ -114,7 +145,7 @@ Expected fields:
 
 ## Admission Knowledge Item
 
-Expected fields:
+Required fields:
 
 ```ts
 {
@@ -126,6 +157,24 @@ Expected fields:
   keyPoint: string;
   examples?: string[];
   pitfalls?: string[];
+}
+```
+
+## Narration Visual Item
+
+Required fields:
+
+```ts
+{
+  id: string;
+  title?: string;
+  narration: string;
+  keywords: string[];
+  visualType?: "dot" | "bar-chart" | "pill" | "keyword" | "comparison";
+  emphasis?: "neutral" | "warning" | "positive" | "critical";
+  tags: string[];
+  bullets: string[];
+  keyPoint: string;
 }
 ```
 

@@ -32,8 +32,10 @@ Use the relevant composition:
 
 - `CityRecommendation`
 - `UniversityReview`
-- `ProfessionalRanking` if implemented.
-- `AdmissionKnowledge` if implemented.
+- `SchoolSpotlight`
+- `ProfessionalRanking`
+- `AdmissionKnowledge`
+- `NarrationVisual`
 
 ## Render
 
@@ -42,6 +44,8 @@ Prefer the engine's script:
 ```powershell
 npm run render
 ```
+
+If `npm run render` still defaults to one composition, use direct Remotion rendering for other compositions.
 
 If rendering directly:
 
